@@ -1,0 +1,13 @@
+{
+  "name": "survey-copilot",
+  "version": "1.0.0",
+  "description": "玩家问卷研究全流程智囊，覆盖问卷设计→回收监控→数据洞察→完整报告，是 interview-guide-generator 的定量研究对应版本。",
+  "main": "SKILL.md",
+  "keywords": ["user-research", "survey", "questionnaire", "ux", "game", "skill"],
+  "author": "zhuzhu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jufors/survey-copilot"
+  }
+}
